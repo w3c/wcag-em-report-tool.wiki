@@ -9,7 +9,7 @@ On this page, you can find the differences between what's currently live and wha
 * [latest preview of 2021 redesign](https://wcag-em-report-tool-2021-redesign.netlify.app/)
 * [current WCAG-EM Report Tool](https://www.w3.org/WAI/eval/report-tool/)
 * [issues tagged “fixed in 2021 redesign”](https://github.com/w3c/wcag-em-report-tool/issues?q=is%3Aissue+is%3Aopen+label%3A%22fixed+in+2021+redesign%22); open issues that can be closed when the redesigned tool launches)
-* [issues tagged “priority 1” but not “fixed in 2021 redesign”](https://github.com/w3c/wcag-em-report-tool/issues?q=is%3Aissue+is%3Aopen+label%3A%22priority+1%22+-label%3A%22fixed+in+2021+redesign%22+); we should probably look at whether they still need to be fixed or can potentially be closed)
+* [issues tagged “priority 1” but not “fixed in 2021 redesign”](https://github.com/w3c/wcag-em-report-tool/issues?q=is%3Aissue+is%3Aopen+label%3A%22priority+1%22+-label%3A%22fixed+in+2021+redesign%22+); we should probably look at whether they still need to be fixed or can potentially be closed
 * [ATAG Report Tool](https://w3.org/WAI/atag/report-tool); a similar tool, previously developed through [EOWG](https://www.w3.org/WAI/EO/wiki/Main_Page)c with largely the same goals
 
 ## Changes from what's currently live
