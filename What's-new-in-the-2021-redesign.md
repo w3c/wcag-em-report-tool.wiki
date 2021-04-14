@@ -1,16 +1,8 @@
 <img src="https://user-images.githubusercontent.com/178782/114709430-d86bd700-9d2c-11eb-8508-c628ef6614d4.png" alt="" width="500" />
 
-In 2021, we will launch a redesign of the WCAG EM Report Tool. It brings the tool in line with the most recent W3C/WAI website redesign, and is rebuilt from scratch.
+In 2021, we will launch a redesign of the WCAG EM Report Tool ([latest preview](https://wcag-em-report-tool-2021-redesign.netlify.app/)). It brings the tool in line with the most recent W3C/WAI website redesign, and is rebuilt from scratch.
 
 On this page, you can find the differences between what's currently live and what is in the new 2021 version ([summary of changes](#changes-from-whats-currently-live), [changes per page](#changes-per-page)). 
-
-## Relevant links 
-
-* [latest preview of 2021 redesign](https://wcag-em-report-tool-2021-redesign.netlify.app/)
-* [current WCAG-EM Report Tool](https://www.w3.org/WAI/eval/report-tool/)
-* [issues tagged “fixed in 2021 redesign”](https://github.com/w3c/wcag-em-report-tool/issues?q=is%3Aissue+is%3Aopen+label%3A%22fixed+in+2021+redesign%22); open issues that can be closed when the redesigned tool launches)
-* [issues tagged “priority 1” but not “fixed in 2021 redesign”](https://github.com/w3c/wcag-em-report-tool/issues?q=is%3Aissue+is%3Aopen+label%3A%22priority+1%22+-label%3A%22fixed+in+2021+redesign%22+); we should probably look at whether they still need to be fixed or can potentially be closed
-* [ATAG Report Tool](https://w3.org/WAI/atag/report-tool); a similar tool, previously developed through [EOWG](https://www.w3.org/WAI/EO/wiki/Main_Page) with largely the same goals. A lot of the visual design and interaction patterns match.
 
 ## Changes from what's currently live
 
@@ -125,3 +117,12 @@ On this page, you can find the differences between what's currently live and wha
 * “Summary of the evaluation findings” renamed to “Executive Summary”
 * A summary of results is displayed with X out of X (X = SCs checked, Y = total to check given the specified conformance target), results are also displayed separated by outcome (Passed, Failed etc). This allows to quickly see the totals. There is an expand/collapse for “Not checked”, to help the user find out which ones they may have forgotten to check. These link back to the relevant part of the Audit page. This mimicks the ATAG Report Tool.
 * Results displayed in a table with a row per Success Criterion and cells for SC, Result and Observations. 
+
+## Relevant links 
+
+* [latest preview of 2021 redesign](https://wcag-em-report-tool-2021-redesign.netlify.app/)
+* [current WCAG-EM Report Tool](https://www.w3.org/WAI/eval/report-tool/)
+* [issues tagged “fixed in 2021 redesign”](https://github.com/w3c/wcag-em-report-tool/issues?q=is%3Aissue+is%3Aopen+label%3A%22fixed+in+2021+redesign%22); open issues that can be closed when the redesigned tool launches)
+* [issues tagged “priority 1” but not “fixed in 2021 redesign”](https://github.com/w3c/wcag-em-report-tool/issues?q=is%3Aissue+is%3Aopen+label%3A%22priority+1%22+-label%3A%22fixed+in+2021+redesign%22+); we should probably look at whether they still need to be fixed or can potentially be closed
+* [ATAG Report Tool](https://w3.org/WAI/atag/report-tool); a similar tool, previously developed through [EOWG](https://www.w3.org/WAI/EO/wiki/Main_Page) with largely the same goals. A lot of the visual design and interaction patterns match.
+
