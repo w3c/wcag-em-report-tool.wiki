@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/178782/114709430-d86bd700-9d2c-11eb-8508-c628ef6614d4.png" alt="" width="500" />
+<a href="https://wcag-em-report-tool-2021-redesign.netlify.app/"><img src="https://user-images.githubusercontent.com/178782/114709430-d86bd700-9d2c-11eb-8508-c628ef6614d4.png" alt="" width="500" /></a>
 
 In 2021, we will launch a redesign of the WCAG EM Report Tool ([latest preview](https://wcag-em-report-tool-2021-redesign.netlify.app/)). It brings the tool in line with the most recent W3C/WAI website redesign, and is rebuilt from scratch.
 
