@@ -1,6 +1,6 @@
 <img src="https://user-images.githubusercontent.com/178782/114709430-d86bd700-9d2c-11eb-8508-c628ef6614d4.png" alt="" width="500" />
 
-In 2021, we will launch a redesign of the WCAG EM Report Tool. It brings the tool in line with the most recent W3C/WAI website redesign, and is built from scratch.
+In 2021, we will launch a redesign of the WCAG EM Report Tool. It brings the tool in line with the most recent W3C/WAI website redesign, and is rebuilt from scratch.
 
 On this page, you can find the differences between what's currently live and what is in the new 2021 version. 
 
@@ -19,11 +19,15 @@ On this page, you can find the differences between what's currently live and wha
 * Add WAI header, footer, grid, typography, colors, spacing (by including the WAI stylesheet)
 * Use [WAI Design Components](https://wai-website-theme.netlify.com/components/) for success criterion, [expand/collapse](https://wai-website-theme.netlify.app/components/excol/single/), [links to external sources](https://wai-website-theme.netlify.app/components/resource-link/) (like Understanding docs and WCAG-EM steps), [Your Report](https://wai-website-theme.netlify.app/components/your-report/)
 * In audit step, update “Sample to evaluate”: make it visually look like filters and rename to “Add results for pages”
+* Summary of results on View Report page, which displays per result category (“Passed”, “Failed” etc)
 
 ### New features
 
 * Import of assertions, for instance from automated tests (format: EARL as JSON-LD)
 * Markdown support in all multiline fields (`textarea`s), so that evaluators can add structure, lists, code examples and images. “Support” technically means the contents are parsed as Markdown in the report.  
+* Addition of the WAI “Help improve this page” box, with direct links to “Fork & Edit on GitHub” and “New GitHub Issue”
+* “Your Report” box to show the name of the project and how many Success Criteria were evaluated in real time, and how many there are given selected WCAG version and conformance target. Helpful for those importing to know what they've imported.
+* The report preview has “Edit” buttons, that let you edit in line (for meta info) or jump to the audit page (for Success Criteria)
 
 ### Tweaks
 
