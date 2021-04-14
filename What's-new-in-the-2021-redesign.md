@@ -10,7 +10,7 @@ On this page, you can find the differences between what's currently live and wha
 * [current WCAG-EM Report Tool](https://www.w3.org/WAI/eval/report-tool/)
 * [issues tagged “fixed in 2021 redesign”](https://github.com/w3c/wcag-em-report-tool/issues?q=is%3Aissue+is%3Aopen+label%3A%22fixed+in+2021+redesign%22); open issues that can be closed when the redesigned tool launches)
 * [issues tagged “priority 1” but not “fixed in 2021 redesign”](https://github.com/w3c/wcag-em-report-tool/issues?q=is%3Aissue+is%3Aopen+label%3A%22priority+1%22+-label%3A%22fixed+in+2021+redesign%22+); we should probably look at whether they still need to be fixed or can potentially be closed
-* [ATAG Report Tool](https://w3.org/WAI/atag/report-tool); a similar tool, previously developed through [EOWG](https://www.w3.org/WAI/EO/wiki/Main_Page)c with largely the same goals
+* [ATAG Report Tool](https://w3.org/WAI/atag/report-tool); a similar tool, previously developed through [EOWG](https://www.w3.org/WAI/EO/wiki/Main_Page)c with largely the same goals. A lot of the visual design and interaction patterns match.
 
 ## Changes from what's currently live
 
@@ -34,3 +34,94 @@ On this page, you can find the differences between what's currently live and wha
 
 * Updated list of technologies (see https://github.com/w3c/wcag-em-report-tool/issues/390)
 
+## Changes per page
+
+### Page: Overview
+
+#### Unchanged
+
+* Content, except for details listed below
+
+#### Changed 
+
+* Heading ‘What this tool does’ removed, heading ‘Overview’ added; this matches the ATAG Report Tool and name of the page in the navigation, and it describes the content below sufficiently
+* Added “Open report” and “New Report” buttons
+
+### Page: Define Scope
+
+#### Unchanged
+
+* Fields
+
+#### Changed
+
+* Sentence “More guidance on this step is provided in WCAG-EM Step 1: Define the Evaluation Scope.”, replaced by a button-like link “Step 1: Define the Evaluation Scope“ (using WAI's [Resource Link](https://wai-website-theme.netlify.app/components/resource-link/) component)
+
+### Page: Explore Website
+
+#### Unchanged
+
+* Fields
+* Content
+
+#### Changed
+
+* Updated list of technologies (see https://github.com/w3c/wcag-em-report-tool/issues/390)
+* Mechanism to add technology. Was: check “Other”, see field appear, use field. Now: field is always exposed
+* Sentence “More guidance on this step is provided in …”, replaced by a button-like link (using WAI's [Resource Link](https://wai-website-theme.netlify.app/components/resource-link/)
+
+### Page: Select Sample
+
+#### Unchanged
+
+* Fields
+* Content
+
+#### Changed
+
+* Essential functionality and Variety of web pages was expand/collapse, no longer is.
+* “Add web page“ uses slightly different UI
+
+### Page: Audit sample
+
+#### Unchanged
+
+* Success criteria are displayed with “Outcome” and “Observation” fields, which can also be added for each page in the sample.
+* Filters exist for WCAG version and conformance target
+
+#### Changed
+
+* Removed “Note” paragraph that explains how to use the sample to evaluate box. Rationale: confuses more than it helps
+* Box “sample to evaluate“: removed info icon, renamed box to “Add results to pages”. Removed functionality to open all selected pages, and functionality set individual pages to completed and uncompleted. Rationale: we suspect these features are little used; with less features and a different label, this function should be easier to understand.
+* Added box “supplement this report from other (automated) tests”
+* Remove heading “Success Criteria to Evaluate Info” and info icon with collapsed info on what to do; this declutters the UI to help the user orient. 
+* Use WAI styles for the success criterion, external links and form fields. 
+  * Use a larger textarea for observations that supports Markdown and include “View in report” link for previewing the observation. This mimicks behaviour in the ATAG Report Tool.
+  * Display full Success Criterion text, with 'show full description' if it contains a list. This mimicks behavior in WCAG QuickRef.
+
+### Page: Report Findings
+
+#### Unchanged
+
+* Fields
+* Content
+
+#### Changed
+
+* Sentence “More guidance on this step is provided in …”, replaced by a button-like link (using WAI's [Resource Link](https://wai-website-theme.netlify.app/components/resource-link/)
+
+### Page: View report
+
+#### Unchanged
+
+* Report is previewed
+
+#### Changed
+
+* Visual design: box around report is removed, report no longer separate from “download and customise this report box”
+* Introductory text and box around download buttons removed, to declutter and mimick ATAG Report Tool 
+* Stylesheet download removed.  Name of the remaining download buttons changed to match those in ATAG Report Tool. HTML and JSON download are now both referred to as “Download Report”, removing the word “Evaluation” and potentially reducing cognitive load (in the existing report tool, HTML was “Download evaluation report”, JSON was “Save evaluation data”).
+* There are now edit buttons with each section, they allow edit in place (meta fields) or link to the relevant part of the audit page (outcomes and observations)
+* “Summary of the evaluation findings” renamed to “Executive Summary”
+* A summary of results is displayed with X out of X (X = SCs checked, Y = total to check given the specified conformance target), results are also displayed separated by outcome (Passed, Failed etc). This allows to quickly see the totals. There is an expand/collapse for “Not checked”, to help the user find out which ones they may have forgotten to check. These link back to the relevant part of the Audit page. This mimicks the ATAG Report Tool.
+* Results displayed in a table with a row per Success Criterion and cells for SC, Result and Observations. 
