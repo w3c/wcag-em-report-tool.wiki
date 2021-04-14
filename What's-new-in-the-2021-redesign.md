@@ -19,6 +19,7 @@ On this page, you can find the differences between what's currently live and wha
 * Add WAI header, footer, grid, typography, colors, spacing (by including the WAI stylesheet)
 * Use [WAI Design Components](https://wai-website-theme.netlify.com/components/) for success criterion, [expand/collapse](https://wai-website-theme.netlify.app/components/excol/single/), [links to external sources](https://wai-website-theme.netlify.app/components/resource-link/) (like Understanding docs and WCAG-EM steps), [Your Report](https://wai-website-theme.netlify.app/components/your-report/)
 * In audit step, update “Sample to evaluate”: make it visually look like filters and rename to “Add results for pages”
+* Move filters for WCAG Version and Levels to a sidebar to establish more visual connection between the filters and the filtered
 * Summary of results on View Report page, which displays per result category (“Passed”, “Failed” etc)
 
 ### New features
