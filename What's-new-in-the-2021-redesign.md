@@ -2,7 +2,7 @@
 
 In 2021, we will launch a redesign of the WCAG EM Report Tool. It brings the tool in line with the most recent W3C/WAI website redesign, and is rebuilt from scratch.
 
-On this page, you can find the differences between what's currently live and what is in the new 2021 version. 
+On this page, you can find the differences between what's currently live and what is in the new 2021 version ([summary of changes](#changes-from-whats-currently-live), [changes per page](#changes-per-page)). 
 
 ## Relevant links 
 
