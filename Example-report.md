@@ -11,3 +11,1179 @@ Save on of the following samples as `evaluation.json` and use the “Open report
 ```
 {"@context":{"reporter":"http://github.com/w3c/wcag-em-report-tool/","wcagem":"http://www.w3.org/TR/WCAG-EM/#","Evaluation":"wcagem:procedure","defineScope":"wcagem:step1","scope":"wcagem:step1a","step1b":{"@id":"wcagem:step1b","@type":"@id"},"conformanceTarget":"step1b","accessibilitySupportBaseline":"wcagem:step1c","additionalEvaluationRequirements":"wcagem:step1d","exploreTarget":"wcagem:step2","essentialFunctionality":"wcagem:step2b","pageTypeVariety":"wcagem:step2c","technologiesReliedUpon":"wcagem:step2d","selectSample":"wcagem:step3","structuredSample":"wcagem:step3a","randomSample":"wcagem:step3b","Website":"wcagem:website","Webpage":"wcagem:webpage","auditSample":"wcagem:step4","reportFindings":"wcagem:step5","documentSteps":"wcagem:step5a","commissioner":"wcagem:commissioner","evaluator":"wcagem:evaluator","evaluationSpecifics":"wcagem:step5b","WCAG":"http://www.w3.org/TR/WCAG/#","WCAG20":"http://www.w3.org/TR/WCAG20/#","WCAG21":"http://www.w3.org/TR/WCAG21/#","WAI":"http://www.w3.org/WAI/","A":"WAI:WCAG2A-Conformance","AA":"WAI:WCAG2AA-Conformance","AAA":"WAI:WCAG2AAA-Conformance","wcagVersion":"WAI:standards-guidelines/wcag/#versions","earl":"http://www.w3.org/ns/earl#","Assertion":"earl:Assertion","TestMode":"earl:TestMode","TestCriterion":"earl:TestCriterion","TestCase":"earl:TestCase","TestRequirement":"earl:TestRequirement","TestSubject":"earl:TestSubject","TestResult":"earl:TestResult","OutcomeValue":"earl:OutcomeValue","Pass":"earl:Pass","Fail":"earl:Fail","CannotTell":"earl:CannotTell","NotApplicable":"earl:NotApplicable","NotTested":"earl:NotTested","assertedBy":"earl:assertedBy","mode":"earl:mode","result":"earl:result","subject":"earl:subject","test":"earl:test","outcome":"earl:outcome","dcterms":"http://purl.org/dc/terms/","title":"dcterms:title","description":"dcterms:description","summary":"dcterms:summary","date":"dcterms:date","hasPart":"dcterms:hasPart","isPartOf":"dcterms:isPartOf","id":"@id","type":"@type","language":"@language"},"language":"en","type":"Evaluation","defineScope":{"id":"_:defineScope","scope":{"description":"","title":"Testwebsite.com"},"conformanceTarget":"A","accessibilitySupportBaseline":"","additionalEvaluationRequirements":"","wcagVersion":"2.0"},"exploreTarget":{"id":"_:exploreTarget","essentialFunctionality":"","pageTypeVariety":"","technologiesReliedUpon":[]},"selectSample":{"id":"_:selectSample","structuredSample":[],"randomSample":[]},"auditSample":[{"type":"Assertion","date":"2021-06-28T11:36:57.380Z","mode":{"type":"TestMode","@value":"earl:manual"},"result":{"type":"TestResult","date":"2021-06-28T11:37:18.974Z","description":"","outcome":{"id":"earl:passed","type":["OutcomeValue","Pass"],"title":"Passed"}},"subject":{"id":"_:subject_1","type":["TestSubject","Website"],"date":"2021-06-28T11:36:55.380Z","description":"","title":"Testwebsite.com"},"test":{"id":"WCAG21:non-text-content","type":["TestCriterion","TestRequirement"],"date":"2021-06-28T11:36:55.381Z"}},{"type":"Assertion","date":"2021-06-28T11:36:57.380Z","mode":{"type":"TestMode","@value":"earl:manual"},"result":{"type":"TestResult","date":"2021-06-28T11:37:20.822Z","description":"","outcome":{"id":"earl:failed","type":["OutcomeValue","Fail"],"title":"Failed"}},"subject":{"id":"_:subject_1","type":["TestSubject","Website"],"date":"2021-06-28T11:36:55.380Z","description":"","title":"Testwebsite.com"},"test":{"id":"WCAG21:audio-only-and-video-only-prerecorded","type":["TestCriterion","TestRequirement"],"date":"2021-06-28T11:36:55.381Z"}},{"type":"Assertion","date":"2021-06-28T11:36:57.381Z","mode":{"type":"TestMode","@value":"earl:manual"},"result":{"type":"TestResult","date":"2021-06-28T11:37:22.988Z","description":"","outcome":{"id":"earl:cantTell","type":["OutcomeValue","CannotTell"],"title":"Cannot tell"}},"subject":{"id":"_:subject_1","type":["TestSubject","Website"],"date":"2021-06-28T11:36:55.380Z","description":"","title":"Testwebsite.com"},"test":{"id":"WCAG21:captions-prerecorded","type":["TestCriterion","TestRequirement"],"date":"2021-06-28T11:36:55.381Z"}},{"type":"Assertion","date":"2021-06-28T11:36:57.381Z","mode":{"type":"TestMode","@value":"earl:manual"},"result":{"type":"TestResult","date":"2021-06-28T11:37:24.881Z","description":"","outcome":{"id":"earl:passed","type":["OutcomeValue","Pass"],"title":"Passed"}},"subject":{"id":"_:subject_1","type":["TestSubject","Website"],"date":"2021-06-28T11:36:55.380Z","description":"","title":"Testwebsite.com"},"test":{"id":"WCAG21:audio-description-or-media-alternative-prerecorded","type":["TestCriterion","TestRequirement"],"date":"2021-06-28T11:36:55.381Z"}},{"type":"Assertion","date":"2021-06-28T11:36:57.381Z","mode":{"type":"TestMode","@value":"earl:manual"},"result":{"type":"TestResult","date":"2021-06-28T11:37:26.415Z","description":"","outcome":{"id":"earl:passed","type":["OutcomeValue","Pass"],"title":"Passed"}},"subject":{"id":"_:subject_1","type":["TestSubject","Website"],"date":"2021-06-28T11:36:55.380Z","description":"","title":"Testwebsite.com"},"test":{"id":"WCAG21:info-and-relationships","type":["TestCriterion","TestRequirement"],"date":"2021-06-28T11:36:55.382Z"}},{"type":"Assertion","date":"2021-06-28T11:36:57.381Z","mode":{"type":"TestMode","@value":"earl:manual"},"result":{"type":"TestResult","date":"2021-06-28T11:37:29.554Z","description":"","outcome":{"id":"earl:inapplicable","type":["OutcomeValue","NotApplicable"],"title":"Not present"}},"subject":{"id":"_:subject_1","type":["TestSubject","Website"],"date":"2021-06-28T11:36:55.380Z","description":"","title":"Testwebsite.com"},"test":{"id":"WCAG21:meaningful-sequence","type":["TestCriterion","TestRequirement"],"date":"2021-06-28T11:36:55.382Z"}},{"type":"Assertion","date":"2021-06-28T11:36:57.381Z","mode":{"type":"TestMode","@value":"earl:manual"},"result":{"type":"TestResult","date":"2021-06-28T11:37:30.928Z","description":"","outcome":{"id":"earl:passed","type":["OutcomeValue","Pass"],"title":"Passed"}},"subject":{"id":"_:subject_1","type":["TestSubject","Website"],"date":"2021-06-28T11:36:55.380Z","description":"","title":"Testwebsite.com"},"test":{"id":"WCAG21:sensory-characteristics","type":["TestCriterion","TestRequirement"],"date":"2021-06-28T11:36:55.382Z"}},{"type":"Assertion","date":"2021-06-28T11:36:57.381Z","mode":{"type":"TestMode","@value":"earl:manual"},"result":{"type":"TestResult","date":"2021-06-28T11:37:32.382Z","description":"","outcome":{"id":"earl:passed","type":["OutcomeValue","Pass"],"title":"Passed"}},"subject":{"id":"_:subject_1","type":["TestSubject","Website"],"date":"2021-06-28T11:36:55.380Z","description":"","title":"Testwebsite.com"},"test":{"id":"WCAG21:use-of-color","type":["TestCriterion","TestRequirement"],"date":"2021-06-28T11:36:55.382Z"}},{"type":"Assertion","date":"2021-06-28T11:36:57.381Z","mode":{"type":"TestMode","@value":"earl:manual"},"result":{"type":"TestResult","date":"2021-06-28T11:37:35.399Z","description":"","outcome":{"id":"earl:inapplicable","type":["OutcomeValue","NotApplicable"],"title":"Not present"}},"subject":{"id":"_:subject_1","type":["TestSubject","Website"],"date":"2021-06-28T11:36:55.380Z","description":"","title":"Testwebsite.com"},"test":{"id":"WCAG21:audio-control","type":["TestCriterion","TestRequirement"],"date":"2021-06-28T11:36:55.382Z"}},{"type":"Assertion","date":"2021-06-28T11:36:57.382Z","mode":{"type":"TestMode","@value":"earl:manual"},"result":{"type":"TestResult","date":"2021-06-28T11:37:37.221Z","description":"","outcome":{"id":"earl:passed","type":["OutcomeValue","Pass"],"title":"Passed"}},"subject":{"id":"_:subject_1","type":["TestSubject","Website"],"date":"2021-06-28T11:36:55.380Z","description":"","title":"Testwebsite.com"},"test":{"id":"WCAG21:keyboard","type":["TestCriterion","TestRequirement"],"date":"2021-06-28T11:36:55.382Z"}},{"type":"Assertion","date":"2021-06-28T11:36:57.382Z","mode":{"type":"TestMode","@value":"earl:manual"},"result":{"type":"TestResult","date":"2021-06-28T11:37:38.750Z","description":"","outcome":{"id":"earl:passed","type":["OutcomeValue","Pass"],"title":"Passed"}},"subject":{"id":"_:subject_1","type":["TestSubject","Website"],"date":"2021-06-28T11:36:55.380Z","description":"","title":"Testwebsite.com"},"test":{"id":"WCAG21:no-keyboard-trap","type":["TestCriterion","TestRequirement"],"date":"2021-06-28T11:36:55.382Z"}},{"type":"Assertion","date":"2021-06-28T11:36:57.382Z","mode":{"type":"TestMode","@value":"earl:manual"},"result":{"type":"TestResult","date":"2021-06-28T11:37:40.536Z","description":"","outcome":{"id":"earl:failed","type":["OutcomeValue","Fail"],"title":"Failed"}},"subject":{"id":"_:subject_1","type":["TestSubject","Website"],"date":"2021-06-28T11:36:55.380Z","description":"","title":"Testwebsite.com"},"test":{"id":"WCAG21:timing-adjustable","type":["TestCriterion","TestRequirement"],"date":"2021-06-28T11:36:55.382Z"}},{"type":"Assertion","date":"2021-06-28T11:36:57.382Z","mode":{"type":"TestMode","@value":"earl:manual"},"result":{"type":"TestResult","date":"2021-06-28T11:37:42.233Z","description":"","outcome":{"id":"earl:passed","type":["OutcomeValue","Pass"],"title":"Passed"}},"subject":{"id":"_:subject_1","type":["TestSubject","Website"],"date":"2021-06-28T11:36:55.380Z","description":"","title":"Testwebsite.com"},"test":{"id":"WCAG21:pause-stop-hide","type":["TestCriterion","TestRequirement"],"date":"2021-06-28T11:36:55.382Z"}},{"type":"Assertion","date":"2021-06-28T11:36:57.382Z","mode":{"type":"TestMode","@value":"earl:manual"},"result":{"type":"TestResult","date":"2021-06-28T11:37:44.239Z","description":"","outcome":{"id":"earl:inapplicable","type":["OutcomeValue","NotApplicable"],"title":"Not present"}},"subject":{"id":"_:subject_1","type":["TestSubject","Website"],"date":"2021-06-28T11:36:55.380Z","description":"","title":"Testwebsite.com"},"test":{"id":"WCAG21:three-flashes-or-below-threshold","type":["TestCriterion","TestRequirement"],"date":"2021-06-28T11:36:55.382Z"}},{"type":"Assertion","date":"2021-06-28T11:36:57.382Z","mode":{"type":"TestMode","@value":"earl:manual"},"result":{"type":"TestResult","date":"2021-06-28T11:37:47.194Z","description":"","outcome":{"id":"earl:passed","type":["OutcomeValue","Pass"],"title":"Passed"}},"subject":{"id":"_:subject_1","type":["TestSubject","Website"],"date":"2021-06-28T11:36:55.380Z","description":"","title":"Testwebsite.com"},"test":{"id":"WCAG21:bypass-blocks","type":["TestCriterion","TestRequirement"],"date":"2021-06-28T11:36:55.382Z"}},{"type":"Assertion","date":"2021-06-28T11:36:57.382Z","mode":{"type":"TestMode","@value":"earl:manual"},"result":{"type":"TestResult","date":"2021-06-28T11:37:51.015Z","description":"","outcome":{"id":"earl:passed","type":["OutcomeValue","Pass"],"title":"Passed"}},"subject":{"id":"_:subject_1","type":["TestSubject","Website"],"date":"2021-06-28T11:36:55.380Z","description":"","title":"Testwebsite.com"},"test":{"id":"WCAG21:page-titled","type":["TestCriterion","TestRequirement"],"date":"2021-06-28T11:36:55.382Z"}},{"type":"Assertion","date":"2021-06-28T11:36:57.382Z","mode":{"type":"TestMode","@value":"earl:manual"},"result":{"type":"TestResult","date":"2021-06-28T11:37:53.859Z","description":"","outcome":{"id":"earl:passed","type":["OutcomeValue","Pass"],"title":"Passed"}},"subject":{"id":"_:subject_1","type":["TestSubject","Website"],"date":"2021-06-28T11:36:55.380Z","description":"","title":"Testwebsite.com"},"test":{"id":"WCAG21:focus-order","type":["TestCriterion","TestRequirement"],"date":"2021-06-28T11:36:55.382Z"}},{"type":"Assertion","date":"2021-06-28T11:36:57.382Z","mode":{"type":"TestMode","@value":"earl:manual"},"result":{"type":"TestResult","date":"2021-06-28T11:37:56.192Z","description":"","outcome":{"id":"earl:passed","type":["OutcomeValue","Pass"],"title":"Passed"}},"subject":{"id":"_:subject_1","type":["TestSubject","Website"],"date":"2021-06-28T11:36:55.380Z","description":"","title":"Testwebsite.com"},"test":{"id":"WCAG21:link-purpose-in-context","type":["TestCriterion","TestRequirement"],"date":"2021-06-28T11:36:55.382Z"}},{"type":"Assertion","date":"2021-06-28T11:36:57.382Z","mode":{"type":"TestMode","@value":"earl:manual"},"result":{"type":"TestResult","date":"2021-06-28T11:37:58.154Z","description":"","outcome":{"id":"earl:passed","type":["OutcomeValue","Pass"],"title":"Passed"}},"subject":{"id":"_:subject_1","type":["TestSubject","Website"],"date":"2021-06-28T11:36:55.380Z","description":"","title":"Testwebsite.com"},"test":{"id":"WCAG21:language-of-page","type":["TestCriterion","TestRequirement"],"date":"2021-06-28T11:36:55.382Z"}},{"type":"Assertion","date":"2021-06-28T11:36:57.382Z","mode":{"type":"TestMode","@value":"earl:manual"},"result":{"type":"TestResult","date":"2021-06-28T11:38:00.272Z","description":"","outcome":{"id":"earl:inapplicable","type":["OutcomeValue","NotApplicable"],"title":"Not present"}},"subject":{"id":"_:subject_1","type":["TestSubject","Website"],"date":"2021-06-28T11:36:55.380Z","description":"","title":"Testwebsite.com"},"test":{"id":"WCAG21:on-focus","type":["TestCriterion","TestRequirement"],"date":"2021-06-28T11:36:55.382Z"}},{"type":"Assertion","date":"2021-06-28T11:36:57.382Z","mode":{"type":"TestMode","@value":"earl:manual"},"result":{"type":"TestResult","date":"2021-06-28T11:38:03.535Z","description":"","outcome":{"id":"earl:inapplicable","type":["OutcomeValue","NotApplicable"],"title":"Not present"}},"subject":{"id":"_:subject_1","type":["TestSubject","Website"],"date":"2021-06-28T11:36:55.380Z","description":"","title":"Testwebsite.com"},"test":{"id":"WCAG21:on-input","type":["TestCriterion","TestRequirement"],"date":"2021-06-28T11:36:55.382Z"}},{"type":"Assertion","date":"2021-06-28T11:36:57.382Z","mode":{"type":"TestMode","@value":"earl:manual"},"result":{"type":"TestResult","date":"2021-06-28T11:38:04.825Z","description":"","outcome":{"id":"earl:passed","type":["OutcomeValue","Pass"],"title":"Passed"}},"subject":{"id":"_:subject_1","type":["TestSubject","Website"],"date":"2021-06-28T11:36:55.380Z","description":"","title":"Testwebsite.com"},"test":{"id":"WCAG21:error-identification","type":["TestCriterion","TestRequirement"],"date":"2021-06-28T11:36:55.383Z"}},{"type":"Assertion","date":"2021-06-28T11:36:57.382Z","mode":{"type":"TestMode","@value":"earl:manual"},"result":{"type":"TestResult","date":"2021-06-28T11:38:06.333Z","description":"","outcome":{"id":"earl:passed","type":["OutcomeValue","Pass"],"title":"Passed"}},"subject":{"id":"_:subject_1","type":["TestSubject","Website"],"date":"2021-06-28T11:36:55.380Z","description":"","title":"Testwebsite.com"},"test":{"id":"WCAG21:labels-or-instructions","type":["TestCriterion","TestRequirement"],"date":"2021-06-28T11:36:55.383Z"}},{"type":"Assertion","date":"2021-06-28T11:36:57.383Z","mode":{"type":"TestMode","@value":"earl:manual"},"result":{"type":"TestResult","date":"2021-06-28T11:38:07.782Z","description":"","outcome":{"id":"earl:passed","type":["OutcomeValue","Pass"],"title":"Passed"}},"subject":{"id":"_:subject_1","type":["TestSubject","Website"],"date":"2021-06-28T11:36:55.380Z","description":"","title":"Testwebsite.com"},"test":{"id":"WCAG21:parsing","type":["TestCriterion","TestRequirement"],"date":"2021-06-28T11:36:55.383Z"}},{"type":"Assertion","date":"2021-06-28T11:36:57.383Z","mode":{"type":"TestMode","@value":"earl:manual"},"result":{"type":"TestResult","date":"2021-06-28T11:38:09.419Z","description":"","outcome":{"id":"earl:passed","type":["OutcomeValue","Pass"],"title":"Passed"}},"subject":{"id":"_:subject_1","type":["TestSubject","Website"],"date":"2021-06-28T11:36:55.380Z","description":"","title":"Testwebsite.com"},"test":{"id":"WCAG21:name-role-value","type":["TestCriterion","TestRequirement"],"date":"2021-06-28T11:36:55.383Z"}}],"reportFindings":{"date":{"type":"http://www.w3.org/TR/NOTE-datetime","@value":"Mon Jun 28 2021"},"summary":"This website looks good, but it can be made just a bit better","title":"","commissioner":"","evaluator":"Testevaluator","documentSteps":[{"id":"_:about"},{"id":"_:defineScope"},{"id":"_:exploreTarget"},{"id":"_:selectSample"}],"evaluationSpecifics":""}}
 ```
+
+```
+{
+  "@graph": [
+    {
+      "@context": {
+        "@vocab": "http://www.w3.org/TR/WCAG-EM/#",
+        "reporter": "https://github.com/w3c/wcag-em-report-tool/",
+        "wcagem": "http://www.w3.org/TR/WCAG-EM/#",
+        "WCAG2": "http://www.w3.org/TR/WCAG21/#",
+        "earl": "http://www.w3.org/ns/earl#",
+        "dct": "http://purl.org/dc/terms/",
+        "wai": "http://www.w3.org/WAI/",
+        "sch": "http://schema.org/",
+        "Evaluation": "wcagem:Evaluation",
+        "EvaluationScope": "wcagem:EvaluationScope",
+        "TestSubject": "earl:TestSubject",
+        "WebSite": "sch:WebSite",
+        "Sample": "wcagem:Sample",
+        "WebPage": "sch:WebPage",
+        "Technology": "WCAG2:dfn-technologies",
+        "Assertion": "earl:Assertion",
+        "Assertor": "earl:Assertor",
+        "TestResult": "earl:TestResult",
+        "title": "dct:title",
+        "summary": "dct:summary",
+        "creator": {
+          "@id": "dct:creator",
+          "@type": "@id"
+        },
+        "date": "dct:date",
+        "commissioner": "wcagem:commissioner",
+        "reliedUponTechnology": "WCAG2:dfn-relied-upon",
+        "evaluationScope": "step1",
+        "commonPages": "step2a",
+        "essentialFunctionality": "step2b",
+        "pageTypeVariety": "step2c",
+        "otherRelevantPages": "step2e",
+        "structuredSample": "step3a",
+        "randomSample": "step3b",
+        "auditResult": "step4",
+        "specifics": "step5b",
+        "publisher": {
+          "@id": "dct:publisher",
+          "@type": "@id"
+        },
+        "conformanceTarget": {
+          "@id": "step1b",
+          "@type": "@id"
+        },
+        "accessibilitySupportBaseline": "step1c",
+        "additionalEvalRequirement": "step1d",
+        "website": "WCAG2:dfn-set-of-web-pages",
+        "siteScope": "step1a",
+        "siteName": "sch:name",
+        "webpage": "WCAG2:dfn-web-page-s",
+        "description": "dct:description",
+        "source": {
+          "@id": "dct:source",
+          "@type": "@id"
+        },
+        "tested": "reporter:blob/master/docs/EARL%2BJSON-LD.md#tested",
+        "test": {
+          "@id": "earl:test",
+          "@type": "@id"
+        },
+        "assertedBy": {
+          "@id": "earl:assertedBy",
+          "@type": "@id"
+        },
+        "subject": {
+          "@id": "earl:subject",
+          "@type": "@id"
+        },
+        "result": "earl:result",
+        "mode": {
+          "@id": "earl:mode",
+          "@type": "@id"
+        },
+        "hasPart": "dct:hasPart",
+        "outcome": {
+          "@id": "earl:outcome",
+          "@type": "@id"
+        },
+        "id": "@id",
+        "type": "@type",
+        "lang": "@language"
+      },
+      "type": "Evaluation",
+      "publisher": "reporter:releases/tag/2.0.0",
+      "lang": "en",
+      "evaluationScope": {
+        "type": "EvaluationScope",
+        "conformanceTarget": "wai:WCAG2AA-Conformance",
+        "additionalEvalRequirement": "",
+        "website": {
+          "type": [
+            "TestSubject",
+            "WebSite"
+          ],
+          "id": "_:website",
+          "siteName": "Mywebsite.com",
+          "siteScope": ""
+        },
+        "accessibilitySupportBaseline": ""
+      },
+      "auditResult": [
+        {
+          "type": "Assertion",
+          "test": "WCAG2:non-text-content",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:24:41 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:audio-only-and-video-only-prerecorded",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:24:42 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:captions-prerecorded",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:24:43 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:audio-description-or-media-alternative-prerecorded",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:24:44 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:captions-live",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:24:46 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:audio-description-prerecorded",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:24:47 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:sign-language-prerecorded",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:extended-audio-description-prerecorded",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:media-alternative-prerecorded",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:audio-only-live",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:info-and-relationships",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:24:51 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:meaningful-sequence",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:24:50 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:sensory-characteristics",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:24:53 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:orientation",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:identify-input-purpose",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:identify-purpose",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:use-of-color",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:24:55 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:audio-control",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:24:56 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:contrast-minimum",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:24:58 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:resize-text",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:24:59 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:images-of-text",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:25:01 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:contrast-enhanced",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:low-or-no-background-audio",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:visual-presentation",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:images-of-text-no-exception",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:reflow",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:non-text-contrast",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:text-spacing",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:content-on-hover-or-focus",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:keyboard",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:25:02 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:no-keyboard-trap",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:25:03 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:keyboard-no-exception",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:character-key-shortcuts",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:timing-adjustable",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:25:05 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:pause-stop-hide",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:25:07 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:no-timing",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:interruptions",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:re-authenticating",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:timeouts",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:three-flashes-or-below-threshold",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:25:08 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:three-flashes",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:animation-from-interactions",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:bypass-blocks",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:25:10 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:page-titled",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:25:11 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:focus-order",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:25:12 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:link-purpose-in-context",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:25:13 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:multiple-ways",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:25:15 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:headings-and-labels",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:25:16 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:focus-visible",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:25:17 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:location",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:link-purpose-link-only",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:section-headings",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:pointer-gestures",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:pointer-cancellation",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:label-in-name",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:motion-actuation",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:target-size",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:concurrent-input-mechanisms",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:language-of-page",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:25:19 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:language-of-parts",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:25:20 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:unusual-words",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:abbreviations",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:reading-level",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:pronunciation",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:on-focus",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:25:22 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:on-input",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:25:23 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:consistent-navigation",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:25:25 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:consistent-identification",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:25:26 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:change-on-request",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:error-identification",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:25:27 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:labels-or-instructions",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:25:29 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:error-suggestion",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:25:30 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:error-prevention-legal-financial-data",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:25:31 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:help",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:error-prevention-all",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:parsing",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:25:33 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:name-role-value",
+          "assertedBy": "_:evaluator",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:passed",
+            "description": "",
+            "date": "2021-06-28 13:25:35 +0200"
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        },
+        {
+          "type": "Assertion",
+          "test": "WCAG2:status-messages",
+          "subject": "_:website",
+          "result": {
+            "type": "TestResult",
+            "outcome": "earl:untested",
+            "description": ""
+          },
+          "mode": "earl:manual",
+          "hasPart": []
+        }
+      ],
+      "title": "Report for Mywebsite.com",
+      "commissioner": "Commissioner1",
+      "summary": "It was a good website",
+      "creator": "_:evaluator",
+      "structuredSample": {
+        "webpage": [
+          {
+            "type": [
+              "TestSubject",
+              "WebPage"
+            ],
+            "id": "_:struct_0",
+            "title": "",
+            "tested": false
+          }
+        ]
+      },
+      "randomSample": {
+        "webpage": [
+          {
+            "type": [
+              "TestSubject",
+              "WebPage"
+            ],
+            "id": "_:rand_0",
+            "title": "",
+            "tested": false
+          }
+        ]
+      },
+      "reliedUponTechnology": [
+        {
+          "title": "HTML5",
+          "id": "http://www.w3.org/TR/html5/",
+          "type": "Technology"
+        },
+        {
+          "title": "CSS",
+          "id": "http://www.w3.org/Style/CSS/specs/",
+          "type": "Technology"
+        }
+      ]
+    },
+    {
+      "@context": {
+        "@vocab": "http://xmlns.com/foaf/0.1/",
+        "id": "@id",
+        "type": "@type"
+      },
+      "id": "_:evaluator",
+      "type": "Person",
+      "name": "Evaluator1"
+    }
+  ]
+}
+```
